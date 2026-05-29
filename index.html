@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Modern golf outfits for men who care about style. Curated golf fits blending streetwear culture with performance — at prices that don't require a country club membership." />
+  <meta name="keywords" content="mens golf outfits, golf fashion, golf streetwear, affordable golf clothes, golf style, best golf polos, golf fits" />
+  <meta property="og:title" content="Golf Fits — Modern Golf Style for Real Golfers" />
+  <meta property="og:description" content="Curated golf fits blending streetwear and performance. No overpriced logos. Just clean fits." />
+  <meta property="og:type" content="website" />
+  <!-- Pinterest meta -->
+  <meta name="pinterest-rich-pin" content="true" />
+  <title>Golf Fits — Modern Golf Style for Real Golfers</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ===== DESIGN TOKENS ===== */
+    :root {
+      --cream:    #F5F0E8;
+      --off-white:#FAFAF7;
+      --sand:     #E8DCC8;
+      --olive:    #4A5240;
+      --olive-lt: #6B7561;
+      --navy:     #1C2B3A;
+      --navy-lt:  #2E445A;
+      --black:    #0F0F0E;
+      --warm-gray:#9A9490;
+      --accent:   #C8A96A; /* warm gold */
+      --white:    #FFFFFF;
+
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-body:    'DM Sans', system-ui, sans-serif;
+
+      --r-sm: 6px;
+      --r-md: 12px;
+      --r-lg: 20px;
+
+      --shadow-sm: 0 2px 12px rgba(15,15,14,.08);
+      --shadow-md: 0 8px 32px rgba(15,15,14,.12);
+      --shadow-lg: 0 20px 60px rgba(15,15,14,.18);
+
+      --max-w: 1140px;
+      --px: 20px;
+    }
+
+    /* ===== RESET ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+    body {
+      font-family: var(--font-body);
+      background: var(--off-white);
+      color: var(--black);
+      line-height: 1.6;
+    }
+    img { display: block; width: 100%; height: auto; }
+    a { text-decoration: none; color: inherit; }
+    button, input { font-family: inherit; }
+
+    /* ===== UTILITIES ===== */
+    .container { max-width: var(--max-w); margin: 0 auto; padding: 0 var(--px); }
+    .section-label {
+      font-family: var(--font-body);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    /* ===== STICKY NAV ===== */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(245,240,232,.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(0,0,0,.06);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px var(--px);
+      max-width: var(--max-w);
+      margin: 0 auto;
+    }
+    .logo {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--navy);
+      letter-spacing: -.02em;
+    }
+    .logo span { color: var(--accent); }
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+    .nav-links a {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--navy);
+      letter-spacing: .04em;
+      transition: color .2s;
+    }
+    .nav-links a:hover { color: var(--accent); }
+    .nav-cta {
+      background: var(--navy);
+      color: var(--cream) !important;
+      padding: 9px 20px;
+      border-radius: 40px;
+      font-size: 13px !important;
+      font-weight: 600 !important;
+      transition: background .2s !important;
+    }
+    .nav-cta:hover { background: var(--olive) !important; color: var(--cream) !important; }
+    @media (max-width: 640px) {
+      .nav-links { display: none; }
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      background: var(--navy);
+      color: var(--white);
+      padding: 80px var(--px) 0;
+      overflow: hidden;
+      position: relative;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 70% 0%, rgba(200,169,106,.15) 0%, transparent 60%);
+      pointer-events: none;
+    }
+    .hero-content {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: end;
+    }
+    .hero-text { padding-bottom: 80px; }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 24px;
+    }
+    .hero-eyebrow::before {
+      content: '';
+      display: block;
+      width: 24px;
+      height: 1px;
+      background: var(--accent);
+    }
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(36px, 6vw, 68px);
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -.02em;
+      margin-bottom: 24px;
+      color: var(--white);
+    }
+    .hero h1 em {
+      font-style: normal;
+      color: var(--accent);
+    }
+    .hero p {
+      font-size: 17px;
+      font-weight: 300;
+      color: rgba(255,255,255,.68);
+      max-width: 400px;
+      margin-bottom: 40px;
+      line-height: 1.7;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--accent);
+      color: var(--navy);
+      font-size: 15px;
+      font-weight: 700;
+      padding: 16px 32px;
+      border-radius: 4px;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      transition: transform .2s, box-shadow .2s;
+      cursor: pointer;
+      border: none;
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(200,169,106,.4); }
+    .btn-primary svg { width: 16px; height: 16px; }
+    .hero-img-wrap {
+      position: relative;
+      align-self: end;
+    }
+    .hero-img-wrap img {
+      border-radius: var(--r-lg) var(--r-lg) 0 0;
+      height: 520px;
+      object-fit: cover;
+      object-position: top center;
+    }
+    .hero-badge {
+      position: absolute;
+      bottom: 32px;
+      left: -24px;
+      background: var(--cream);
+      color: var(--navy);
+      padding: 14px 20px;
+      border-radius: var(--r-md);
+      box-shadow: var(--shadow-lg);
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+    .hero-badge span {
+      display: block;
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--olive);
+    }
+    @media (max-width: 768px) {
+      .hero { padding: 60px var(--px) 0; }
+      .hero-content { grid-template-columns: 1fr; gap: 40px; }
+      .hero-text { padding-bottom: 0; }
+      .hero-img-wrap img { height: 340px; border-radius: var(--r-md) var(--r-md) 0 0; }
+      .hero-badge { display: none; }
+    }
+
+    /* ===== TRUST BAR ===== */
+    .trust-bar {
+      background: var(--cream);
+      border-bottom: 1px solid var(--sand);
+      padding: 16px var(--px);
+    }
+    .trust-bar-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--olive);
+    }
+    .trust-item svg { width: 16px; height: 16px; flex-shrink: 0; }
+
+    /* ===== OUTFITS SECTION ===== */
+    .outfits {
+      padding: 100px var(--px);
+      background: var(--off-white);
+    }
+    .section-header {
+      max-width: var(--max-w);
+      margin: 0 auto 56px;
+    }
+    .section-header h2 {
+      font-family: var(--font-display);
+      font-size: clamp(28px, 4vw, 44px);
+      font-weight: 900;
+      letter-spacing: -.02em;
+      color: var(--navy);
+      line-height: 1.1;
+    }
+    .section-header p {
+      color: var(--warm-gray);
+      font-size: 16px;
+      margin-top: 12px;
+      max-width: 500px;
+    }
+    .outfits-grid {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+    .outfit-card {
+      background: var(--white);
+      border-radius: var(--r-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: transform .3s, box-shadow .3s;
+      display: flex;
+      flex-direction: column;
+    }
+    .outfit-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+    .outfit-img {
+      position: relative;
+      overflow: hidden;
+    }
+    .outfit-img img {
+      height: 300px;
+      object-fit: cover;
+      transition: transform .5s ease;
+    }
+    .outfit-card:hover .outfit-img img { transform: scale(1.04); }
+    .outfit-tag {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      background: var(--navy);
+      color: var(--cream);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: 40px;
+    }
+    .outfit-body {
+      padding: 24px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .outfit-body h3 {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 8px;
+      letter-spacing: -.01em;
+    }
+    .outfit-body p {
+      font-size: 14px;
+      color: var(--warm-gray);
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+    .product-links {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+    .product-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 14px;
+      background: var(--cream);
+      border-radius: var(--r-sm);
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--navy);
+      transition: background .2s;
+      gap: 8px;
+    }
+    .product-link:hover { background: var(--sand); }
+    .product-link-name { flex: 1; }
+    .product-link-price {
+      font-size: 12px;
+      color: var(--olive);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .product-link-arrow { color: var(--accent); font-size: 14px; }
+    .btn-outfit {
+      display: block;
+      text-align: center;
+      background: var(--navy);
+      color: var(--cream);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      padding: 14px;
+      border-radius: var(--r-sm);
+      transition: background .2s;
+      margin-top: auto;
+    }
+    .btn-outfit:hover { background: var(--olive); }
+    @media (max-width: 680px) {
+      .outfits-grid { grid-template-columns: 1fr; }
+      .outfit-img img { height: 240px; }
+    }
+
+    /* ===== WHY TRUST US ===== */
+    .trust {
+      background: var(--navy);
+      color: var(--white);
+      padding: 100px var(--px);
+      position: relative;
+      overflow: hidden;
+    }
+    .trust::before {
+      content: '';
+      position: absolute;
+      top: -100px;
+      right: -100px;
+      width: 500px;
+      height: 500px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(200,169,106,.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .trust-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+    .trust-text h2 {
+      font-family: var(--font-display);
+      font-size: clamp(28px, 4vw, 44px);
+      font-weight: 900;
+      line-height: 1.1;
+      letter-spacing: -.02em;
+      margin-bottom: 20px;
+    }
+    .trust-text h2 em { font-style: normal; color: var(--accent); }
+    .trust-text p {
+      color: rgba(255,255,255,.6);
+      font-size: 16px;
+      line-height: 1.8;
+      margin-bottom: 36px;
+    }
+    .trust-pillars {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .pillar {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .pillar-icon {
+      width: 40px;
+      height: 40px;
+      background: rgba(200,169,106,.15);
+      border-radius: var(--r-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: var(--accent);
+      font-size: 18px;
+    }
+    .pillar-text h4 {
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 4px;
+      color: var(--white);
+    }
+    .pillar-text p {
+      font-size: 13px;
+      color: rgba(255,255,255,.5);
+      margin: 0;
+      line-height: 1.5;
+    }
+    .trust-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .stat-card {
+      background: rgba(255,255,255,.05);
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: var(--r-md);
+      padding: 28px 24px;
+    }
+    .stat-card .num {
+      font-family: var(--font-display);
+      font-size: 40px;
+      font-weight: 900;
+      color: var(--accent);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+    .stat-card .label {
+      font-size: 13px;
+      color: rgba(255,255,255,.5);
+      font-weight: 400;
+    }
+    @media (max-width: 768px) {
+      .trust-inner { grid-template-columns: 1fr; gap: 60px; }
+    }
+
+    /* ===== TRENDING PRODUCTS ===== */
+    .trending {
+      padding: 100px var(--px);
+      background: var(--cream);
+    }
+    .category-tabs {
+      max-width: var(--max-w);
+      margin: 0 auto 40px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      background: transparent;
+      border: 1.5px solid var(--sand);
+      color: var(--warm-gray);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 18px;
+      border-radius: 40px;
+      cursor: pointer;
+      transition: all .2s;
+      letter-spacing: .04em;
+    }
+    .tab-btn.active, .tab-btn:hover {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: var(--cream);
+    }
+    .products-grid {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .product-card {
+      background: var(--white);
+      border-radius: var(--r-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: transform .3s, box-shadow .3s;
+    }
+    .product-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+    .product-card .prod-img {
+      height: 200px;
+      object-fit: cover;
+      background: var(--sand);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 40px;
+      color: var(--warm-gray);
+      overflow: hidden;
+    }
+    .product-card .prod-img img { height: 200px; object-fit: cover; }
+    .prod-info { padding: 16px; }
+    .prod-category {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    .prod-name {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 4px;
+      line-height: 1.4;
+    }
+    .prod-price {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--olive);
+      margin-bottom: 12px;
+    }
+    .prod-price .was {
+      color: var(--warm-gray);
+      text-decoration: line-through;
+      font-weight: 400;
+      margin-left: 6px;
+      font-size: 12px;
+    }
+    .btn-shop-sm {
+      display: block;
+      text-align: center;
+      background: var(--cream);
+      color: var(--navy);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      padding: 10px;
+      border-radius: var(--r-sm);
+      transition: all .2s;
+    }
+    .btn-shop-sm:hover { background: var(--navy); color: var(--cream); }
+    @media (max-width: 900px) { .products-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 480px) { .products-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; } }
+
+    /* ===== EMAIL CAPTURE ===== */
+    .email-section {
+      background: var(--olive);
+      padding: 80px var(--px);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .email-section::before {
+      content: 'GOLF';
+      position: absolute;
+      font-family: var(--font-display);
+      font-size: 200px;
+      font-weight: 900;
+      color: rgba(255,255,255,.04);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%,-50%);
+      white-space: nowrap;
+      pointer-events: none;
+      letter-spacing: -.04em;
+    }
+    .email-inner {
+      max-width: 540px;
+      margin: 0 auto;
+      position: relative;
+    }
+    .email-section h2 {
+      font-family: var(--font-display);
+      font-size: clamp(26px, 4vw, 38px);
+      font-weight: 900;
+      color: var(--cream);
+      margin-bottom: 12px;
+      letter-spacing: -.02em;
+      line-height: 1.15;
+    }
+    .email-section p {
+      color: rgba(245,240,232,.65);
+      font-size: 15px;
+      margin-bottom: 32px;
+      line-height: 1.6;
+    }
+    .email-form {
+      display: flex;
+      gap: 10px;
+      max-width: 440px;
+      margin: 0 auto;
+    }
+    .email-form input {
+      flex: 1;
+      padding: 16px 20px;
+      border: none;
+      border-radius: var(--r-sm);
+      background: rgba(255,255,255,.12);
+      color: var(--cream);
+      font-size: 15px;
+      outline: none;
+      transition: background .2s;
+    }
+    .email-form input::placeholder { color: rgba(245,240,232,.45); }
+    .email-form input:focus { background: rgba(255,255,255,.2); }
+    .btn-email {
+      background: var(--accent);
+      color: var(--navy);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      padding: 16px 24px;
+      border-radius: var(--r-sm);
+      border: none;
+      cursor: pointer;
+      transition: transform .2s, box-shadow .2s;
+      white-space: nowrap;
+    }
+    .btn-email:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,.2); }
+    .email-note {
+      font-size: 12px;
+      color: rgba(245,240,232,.4);
+      margin-top: 14px;
+    }
+    @media (max-width: 480px) {
+      .email-form { flex-direction: column; }
+      .btn-email { padding: 16px; }
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: var(--black);
+      color: rgba(255,255,255,.5);
+      padding: 60px var(--px) 32px;
+    }
+    .footer-grid {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 48px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+      margin-bottom: 32px;
+    }
+    .footer-brand .logo { color: var(--cream); margin-bottom: 16px; }
+    .footer-brand p { font-size: 13px; line-height: 1.7; max-width: 240px; }
+    .social-links {
+      display: flex;
+      gap: 14px;
+      margin-top: 24px;
+    }
+    .social-link {
+      width: 36px; height: 36px;
+      border-radius: 50%;
+      background: rgba(255,255,255,.08);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 14px;
+      transition: background .2s;
+      color: rgba(255,255,255,.6);
+    }
+    .social-link:hover { background: var(--accent); color: var(--navy); }
+    .footer-col h4 {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,.3);
+      margin-bottom: 16px;
+    }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-col ul li a {
+      font-size: 13px;
+      color: rgba(255,255,255,.5);
+      transition: color .2s;
+    }
+    .footer-col ul li a:hover { color: var(--accent); }
+    .footer-bottom {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .footer-bottom p { font-size: 12px; line-height: 1.6; }
+    .affiliate-disclosure {
+      font-size: 11px;
+      color: rgba(255,255,255,.3);
+      max-width: 540px;
+      line-height: 1.7;
+    }
+    @media (max-width: 768px) {
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .footer-brand { grid-column: 1 / -1; }
+    }
+    @media (max-width: 480px) {
+      .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+    }
+
+    /* ===== FADE-IN ANIMATION ===== */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .6s ease, transform .6s ease;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav>
+    <div class="nav-inner">
+      <div class="logo">Golf<span>Fits</span></div>
+      <ul class="nav-links">
+        <li><a href="#outfits">Outfits</a></li>
+        <li><a href="#trending">Products</a></li>
+        <li><a href="#email">Newsletter</a></li>
+        <li><a href="#outfits" class="nav-cta">Shop Fits →</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-text fade-up">
+        <div class="hero-eyebrow">2025 Golf Style Guide</div>
+        <h1>Modern Golf Fits Without the <em>Country Club</em> Price</h1>
+        <p>Curated outfits blending streetwear aesthetics and golf performance. Look sharp on the course without dropping a mortgage payment.</p>
+        <a href="#outfits" class="btn-primary">
+          Shop The Fits
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+      <div class="hero-img-wrap fade-up" style="transition-delay:.15s">
+        <!-- Replace with your hero image. Source: Unsplash / Pexels search "golf fashion men" -->
+        <img
+          src="https://images.unsplash.com/photo-1535131749006-b7f58c99034b?w=800&q=80"
+          alt="Modern men's golf outfit on the course"
+          loading="eager"
+        />
+        <div class="hero-badge">
+          <span>$1,200+</span>
+          saved vs luxury brands
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRUST BAR ===== -->
+  <div class="trust-bar">
+    <div class="trust-bar-inner">
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        Hand-curated by real golfers
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        Under $200 per full fit
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        Updated weekly
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+        10k+ golfers trust us
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== FEATURED OUTFITS ===== -->
+  <section class="outfits" id="outfits">
+    <div class="section-header fade-up">
+      <div class="section-label">Curated Fits</div>
+      <h2>Four Looks. Zero Overthinking.</h2>
+      <p>Every fit built around pieces that actually work together — and won't break the bank.</p>
+    </div>
+
+    <div class="outfits-grid">
+
+      <!-- OUTFIT 1 -->
+      <div class="outfit-card fade-up">
+        <div class="outfit-img">
+          <img
+            src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=700&q=80"
+            alt="Weekend Scramble golf outfit"
+            loading="lazy"
+          />
+          <span class="outfit-tag">Most Popular</span>
+        </div>
+        <div class="outfit-body">
+          <h3>Weekend Scramble Fit</h3>
+          <p>Clean and effortless — for the Saturday morning tee time with zero drama.</p>
+          <div class="product-links">
+            <a href="#" class="product-link" target="_blank" rel="noopener sponsored">
+              <span class="product-link-name">🧢 Titleist Players Performance Hat</span>
+              <span class="product-link-price">$32</span>
+              <span class="product-link-arrow">→</span>
+            </a>
+            <a href="#" class="product-link" target="_blank" rel="noopener sponsored">
+              <span class="product-link-name">👕 KJUS Alee Stretch Polo</span>
+              <span class="product-link-price">$85</span>
+              <span class="product-link-arrow">→</span>
+            </a>
+            <a href="#" class="product-link" target="_blank" rel="noopener sponsored">
+              <span class="product-link-name">🩳 Linksoul Boardwalker Shorts</span>
+              <span class="product-link-price">$65</span>
+              <span class="product-link-arrow">→</span>
+            </a>
+            <a href="#" class="product-link" target="_blank" rel="noopener sponsored">
+              <span class="product-link-name">👟 Adidas Codechaos Golf Shoes</span>
+              <span class="product-link-price">$110</span>
+              <span class="product-link-arrow">→</span>
+            </a>
+          </div>
+          <a href="#" class="btn-outfit" target="_blank" rel="noopener sponsored">Shop This Fit →</a>
+        </div>
+      </div>
+
+      <!-- OUTFIT 2 -->
+      <div class="outfit-card fade-up" style="transition-delay:.1s">
+        <div class="outfit-img">
+          <img
+            src="https://images.unsplash.com/photo-1498889444388-e67ea62c464b?w=700&q=80"
+            alt="Classic Country Club golf outfit"
+            loading="lazy"
+          />
+          <span class="outfit-tag">Classic</span>
+        </div>
+        <div class="outfit-body">
+          <h3>Classic Country Club Fit</h3>
+          <p>Timeless prep energy. The fit that still turns heads at the first tee without looking stuffy.</p>
+          <div class="product-links">
+            <a href="#" class="product-link" target="_blank" rel="noopener sponsored">
+              <span class="product-link-name">🧢 Peter Millar Crown Sport Cap</span>
+              <span class="product-link-price">$45</span>
+              <span class="product-link-arrow">→</span>
+            </a>
+            <a href="#" class="product-link" target="_blank" rel="noopener sponsored">
+              <span class="product-link-name">👕 Polo Ralph Lauren Golf Polo</span>
+              <span class="product-link-price">$75</span>
+              <span class="product-link-arrow">→</span>
+            </a>
+            <a href="#" class="product-link" target="_blank" rel="noopener sponsored">
+              <span class="product-link-name">🩳 Bonobos Stretch Golf Chinos</span>
+              <span class="product-link-price">$89</span>
+              <span class="product-link-arrow">→</span>
+            </a>
+            <a href="#" class="product-link" target="_blank" rel="noopener sponsored">
+              <span class="product-link-name">👟 FootJoy Pro SL Shoes</span>
+              <span class="product-link-price">$130</span>
+              <span class="product-link-arrow">→</span>
+            </a>
+          </div>
+          <a href="#" class="btn-outfit" target="_blank" rel="noopener sponsored">Shop This Fit →</a>
+        </div>
+      </div>
+
+      <!-- OUTFIT 3 -->
+      <div class="outfit-card fade-up" style="transition-delay:.05s">
+        <div class="outfit-img">
+          <img
+            src="https://images.unsplash.com/photo-1611262588024-d12430b98920?w=700&q=80"
+            alt="Athletic Range golf outfit"
+            loading="lazy"
+          />
+          <span class="outfit-tag">High Performance</span>
+        </div>
+        <div class="outfit-body">
+          <h3>Athletic Range Fit</h3>
+          <p>Built for range sessions and back-to-back rounds. Maximum mobility, minimum bulk.</p>
+          <div class="product-links">
+            <a href="#" class="product-link" target="_blank" rel="noopener sponsored">
+              <span class="product-link-name">🧢 Nike Dri-FIT ADV Club Cap</span>
+              <span class="product-link-price">$38</span>
+              <span class="product-link-arrow">→</span>
+            </a>
+            <a href="#" class="product-link" target="_blank" rel="noopener sponsored">
+              <span class="product-link-name">👕 Under Armour Playoff Polo 3.0</span>
+              <span class="product-link-price">$55</span>
+              <span class="product-link-arrow">→</span>
+            </a>
+            <a href="#" class="product-link" target="_blank" rel="noopener sponsored">
+              <span class="product-link-name">🩳 PUMA Golf Jackpot Shorts</span>
+              <span class="product-link-price">$48</span>
+              <span class="product-link-arrow">→</span>
+            </a>
+            <a href="#" class="product-link" target="_blank" rel="noopener sponsored">
+              <span class="product-link-name">👟 Nike Infinity G Golf Shoes</span>
+              <span class="product-link-price">$95</span>
+              <span class="product-link-arrow">→</span>
+            </a>
+          </div>
+          <a href="#" class="btn-outfit" target="_blank" rel="noopener sponsored">Shop This Fit →</a>
+        </div>
+      </div>
+
+      <!-- OUTFIT 4 -->
+      <div class="outfit-card fade-up" style="transition-delay:.15s">
+        <div class="outfit-img">
+          <img
+            src="https://images.unsplash.com/photo-1590736969955-71cc94901144?w=700&q=80"
+            alt="Summer Golf outfit"
+            loading="lazy"
+          />
+          <span class="outfit-tag">Summer ☀️</span>
+        </div>
+        <div class="outfit-body">
+          <h3>Summer Golf Fit</h3>
+          <p>Light layers and breathable tech for the dog days of summer. Stay cool and sharp in the heat.</p>
+          <div class="product-links">
+            <a href="#" class="product-link" target="_blank" rel="noopener sponsored">
+              <span class="product-link-name">🧢 Callaway UV Protection Hat</span>
+              <span class="product-link-price">$28</span>
+              <span class="product-link-arrow">→</span>
+            </a>
+            <a href="#" class="product-link" target="_blank" rel="noopener sponsored">
+              <span class="product-link-name">👕 J.Lindeberg Tour Tech Polo</span>
+              <span class="product-link-price">$70</span>
+              <span class="product-link-arrow">→</span>
+            </a>
+            <a href="#" class="product-link" target="_blank" rel="noopener sponsored">
+              <span class="product-link-name">🩳 TravisMathew On Tap Shorts</span>
+              <span class="product-link-price">$79</span>
+              <span class="product-link-arrow">→</span>
+            </a>
+            <a href="#" class="product-link" target="_blank" rel="noopener sponsored">
+              <span class="product-link-name">👟 G/FORE DISRUPTOR Spikeless</span>
+              <span class="product-link-price">$185</span>
+              <span class="product-link-arrow">→</span>
+            </a>
+          </div>
+          <a href="#" class="btn-outfit" target="_blank" rel="noopener sponsored">Shop This Fit →</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== WHY TRUST US ===== -->
+  <section class="trust">
+    <div class="trust-inner">
+      <div class="trust-text fade-up">
+        <div class="section-label">Why GolfFits</div>
+        <h2>Built for golfers who <em>actually</em> care about style</h2>
+        <p>We're not a brand. We're not a magazine. We're two guys who wanted to look good on the course without paying luxury prices — so we built the resource we wished existed.</p>
+        <div class="trust-pillars">
+          <div class="pillar">
+            <div class="pillar-icon">✦</div>
+            <div class="pillar-text">
+              <h4>Ruthlessly Curated</h4>
+              <p>Every product earns its place. We research, filter, and only keep what actually looks good.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon">$</div>
+            <div class="pillar-text">
+              <h4>No Overpriced Logos</h4>
+              <p>Full outfits under $200. We prove premium aesthetics don't require a $400 polo.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon">◎</div>
+            <div class="pillar-text">
+              <h4>Style-First Thinking</h4>
+              <p>We approach golf fashion like streetwear — color theory, silhouettes, proportion, all of it.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-icon">↻</div>
+            <div class="pillar-text">
+              <h4>Updated Weekly</h4>
+              <p>New fits every Friday. We stay on top of drops, sales, and what's actually trending.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="trust-stats fade-up" style="transition-delay:.2s">
+        <div class="stat-card">
+          <div class="num">10k+</div>
+          <div class="label">golfers trust our fits each month</div>
+        </div>
+        <div class="stat-card">
+          <div class="num">$180</div>
+          <div class="label">average full outfit cost we curate</div>
+        </div>
+        <div class="stat-card">
+          <div class="num">4.8★</div>
+          <div class="label">average product rating across picks</div>
+        </div>
+        <div class="stat-card">
+          <div class="num">48h</div>
+          <div class="label">turnaround on new outfit drops</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRENDING PRODUCTS ===== -->
+  <section class="trending" id="trending">
+    <div class="section-header fade-up">
+      <div class="section-label">Individual Pieces</div>
+      <h2>Trending Right Now</h2>
+      <p>Best-selling individual pieces to mix, match, and build your own fit.</p>
+    </div>
+
+    <div class="category-tabs fade-up">
+      <button class="tab-btn active" onclick="filterCategory('all', this)">All</button>
+      <button class="tab-btn" onclick="filterCategory('hat', this)">Hats</button>
+      <button class="tab-btn" onclick="filterCategory('polo', this)">Polos</button>
+      <button class="tab-btn" onclick="filterCategory('qzip', this)">Quarter-Zips</button>
+      <button class="tab-btn" onclick="filterCategory('shorts', this)">Shorts</button>
+      <button class="tab-btn" onclick="filterCategory('shoes', this)">Shoes</button>
+    </div>
+
+    <div class="products-grid" id="productsGrid">
+
+      <div class="product-card" data-cat="hat">
+        <div class="prod-img">
+          <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=400&q=80" alt="Golf Hat" loading="lazy"/>
+        </div>
+        <div class="prod-info">
+          <div class="prod-category">Hat</div>
+          <div class="prod-name">Titleist Tour Performance Cap</div>
+          <div class="prod-price">$32 <span class="was">$40</span></div>
+          <a href="#" class="btn-shop-sm" target="_blank" rel="noopener sponsored">Shop Now →</a>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="polo">
+        <div class="prod-img">
+          <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=400&q=80" alt="Golf Polo" loading="lazy"/>
+        </div>
+        <div class="prod-info">
+          <div class="prod-category">Polo</div>
+          <div class="prod-name">Nike Dri-FIT Victory Stripe Polo</div>
+          <div class="prod-price">$55</div>
+          <a href="#" class="btn-shop-sm" target="_blank" rel="noopener sponsored">Shop Now →</a>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="qzip">
+        <div class="prod-img">
+          <img src="https://images.unsplash.com/photo-1578587018452-892bacefd3f2?w=400&q=80" alt="Quarter Zip" loading="lazy"/>
+        </div>
+        <div class="prod-info">
+          <div class="prod-category">Quarter-Zip</div>
+          <div class="prod-name">Cutter & Buck Shoreline Pullover</div>
+          <div class="prod-price">$78 <span class="was">$95</span></div>
+          <a href="#" class="btn-shop-sm" target="_blank" rel="noopener sponsored">Shop Now →</a>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="shorts">
+        <div class="prod-img">
+          <img src="https://images.unsplash.com/photo-1594938298603-c8148c4b4645?w=400&q=80" alt="Golf Shorts" loading="lazy"/>
+        </div>
+        <div class="prod-info">
+          <div class="prod-category">Shorts</div>
+          <div class="prod-name">Adidas Ultimate365 Golf Shorts</div>
+          <div class="prod-price">$60</div>
+          <a href="#" class="btn-shop-sm" target="_blank" rel="noopener sponsored">Shop Now →</a>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="shoes">
+        <div class="prod-img">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80" alt="Golf Shoes" loading="lazy"/>
+        </div>
+        <div class="prod-info">
+          <div class="prod-category">Shoes</div>
+          <div class="prod-name">FootJoy Flex XP Spikeless</div>
+          <div class="prod-price">$100 <span class="was">$120</span></div>
+          <a href="#" class="btn-shop-sm" target="_blank" rel="noopener sponsored">Shop Now →</a>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="hat">
+        <div class="prod-img">
+          <img src="https://images.unsplash.com/photo-1541976590-713941681591?w=400&q=80" alt="Golf Hat" loading="lazy"/>
+        </div>
+        <div class="prod-info">
+          <div class="prod-category">Hat</div>
+          <div class="prod-name">Callaway Opti-Vent Mesh Hat</div>
+          <div class="prod-price">$28</div>
+          <a href="#" class="btn-shop-sm" target="_blank" rel="noopener sponsored">Shop Now →</a>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="polo">
+        <div class="prod-img">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80" alt="Golf Polo" loading="lazy"/>
+        </div>
+        <div class="prod-info">
+          <div class="prod-category">Polo</div>
+          <div class="prod-name">PUMA Gamer Polo — Olive Colorway</div>
+          <div class="prod-price">$48</div>
+          <a href="#" class="btn-shop-sm" target="_blank" rel="noopener sponsored">Shop Now →</a>
+        </div>
+      </div>
+
+      <div class="product-card" data-cat="qzip">
+        <div class="prod-img">
+          <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=400&q=80" alt="Quarter Zip" loading="lazy"/>
+        </div>
+        <div class="prod-info">
+          <div class="prod-category">Quarter-Zip</div>
+          <div class="prod-name">TravisMathew Harrington 2.0 QZ</div>
+          <div class="prod-price">$88</div>
+          <a href="#" class="btn-shop-sm" target="_blank" rel="noopener sponsored">Shop Now →</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== EMAIL CAPTURE ===== -->
+  <section class="email-section" id="email">
+    <div class="email-inner fade-up">
+      <div class="section-label" style="color:rgba(245,240,232,.5)">Free Weekly Newsletter</div>
+      <h2>Get Weekly Golf Fit Inspiration</h2>
+      <p>New outfit drops, sale alerts, and style tips — every Friday morning. Join 10,000+ golfers who actually give a damn about how they look on the course.</p>
+      <div class="email-form">
+        <input type="email" placeholder="your@email.com" aria-label="Email address" />
+        <button class="btn-email" onclick="handleEmailSubmit(this)">Get Fits →</button>
+      </div>
+      <p class="email-note">No spam. Unsubscribe anytime. We respect your inbox.</p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">Golf<span>Fits</span></div>
+        <p>Curated golf style for men who care about looking good without going broke. No luxury gatekeeping. Just clean fits.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Pinterest" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 0C5.373 0 0 5.373 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 0 1 .083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.632-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="TikTok" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.69a8.2 8.2 0 0 0 4.8 1.54V6.78a4.85 4.85 0 0 1-1.04-.09z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Outfits</h4>
+        <ul>
+          <li><a href="#outfits">Weekend Scramble</a></li>
+          <li><a href="#outfits">Country Club</a></li>
+          <li><a href="#outfits">Athletic Range</a></li>
+          <li><a href="#outfits">Summer Fits</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Shop By</h4>
+        <ul>
+          <li><a href="#trending">Hats</a></li>
+          <li><a href="#trending">Polos</a></li>
+          <li><a href="#trending">Quarter-Zips</a></li>
+          <li><a href="#trending">Shorts</a></li>
+          <li><a href="#trending">Shoes</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>About</h4>
+        <ul>
+          <li><a href="#">Our Story</a></li>
+          <li><a href="#">Newsletter</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Affiliate Disclosure</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p style="color:rgba(255,255,255,.3); font-size:12px">© 2025 GolfFits. All rights reserved.</p>
+      <p class="affiliate-disclosure">
+        <strong style="color:rgba(255,255,255,.4)">Affiliate Disclosure:</strong> GolfFits participates in affiliate programs including Amazon Associates, LTK, ShareASale, and CJ Affiliate. We earn a small commission on qualifying purchases at no extra cost to you. Our recommendations are always based on honest editorial opinion — we only feature products we'd actually wear.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    // ===== SCROLL FADE-IN =====
+    const fadeEls = document.querySelectorAll('.fade-up');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    fadeEls.forEach(el => observer.observe(el));
+
+    // ===== PRODUCT CATEGORY FILTER =====
+    function filterCategory(cat, btn) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.product-card').forEach(card => {
+        card.style.display = (cat === 'all' || card.dataset.cat === cat) ? '' : 'none';
+      });
+    }
+
+    // ===== EMAIL SUBMIT =====
+    function handleEmailSubmit(btn) {
+      const input = btn.previousElementSibling;
+      if (!input.value || !input.value.includes('@')) {
+        input.style.outline = '2px solid #e05';
+        setTimeout(() => input.style.outline = '', 1500);
+        return;
+      }
+      btn.textContent = '✓ You\'re In!';
+      btn.style.background = '#4A5240';
+      btn.style.color = '#F5F0E8';
+      input.value = '';
+      input.disabled = true;
+      btn.disabled = true;
+    }
+  </script>
+
+</body>
+</html>
